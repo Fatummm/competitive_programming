@@ -13,6 +13,8 @@ using namespace __gnu_pbds;
 
 using namespace std;
 
+constexpr int inf = 2e9;
+
 template <typename T>
 void print(const T& v) {
   for (const auto& el : v) {
