@@ -1,9 +1,5 @@
 #include <bits/stdc++.h>
 
-#include <ext/pb_ds/tree_policy.hpp>
-#include <ext/pb_ds/assoc_container.hpp>
-using namespace __gnu_pbds;
-
 #define int int64_t
 #define rep(i, n) for (int i = 0; i < n; ++i)
 #define all(v) v.begin(), v.end()
